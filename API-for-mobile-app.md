@@ -1,3 +1,3 @@
 | Nr. | HTTP method | URI | Explanation | Parameters | Example | Request (JSON) | Response (JSON) |
 |-----|-------------|-----|-------------|------------|---------|----------------|-----------------|
-| 1 | GET | /mobile/login | User authentication | Query: `username`; <br /> Query: `password` | http://parking5.sidan.is/mobile/login/?username=nr4&password=nr4 | None | [JSON](https://raw.github.com/idega/parking/master/resources/json-examples/response/nr-1-authentication.json) |
+| 1 | GET | /mobile/login | User authentication | Query: `username`; <br /> Query: `password` | http://parking5.sidan.is/mobile/login/?username=USER_NAME&password=PASSWORD | None | [JSON](https://raw.github.com/idega/parking/master/resources/json-examples/response/nr-1-authentication.json) |
