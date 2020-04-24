@@ -1,0 +1,1 @@
+Instructions to set up portable receipt printer OC2 or OC3 from Honeywell (https://www.honeywellaidc.com/en/-/media/en/files-public/data-sheets/oc2-oc3-mobile-printer-data-sheet-en.pdf)
