@@ -1,0 +1,5 @@
+| Nr. | HTTP method | URI | Explanation | Parameters | Example | Request (JSON) | Response (JSON) |
+|-----|-------------|-----|-------------|------------|---------|----------------|-----------------|
+||| All URIs start with **/parking/api/1.0** ||||||
+| 1 | POST | /permit/application | Creates application for parking permit | Header: `Authorization ` | https://reykjavik.parking.idega.is/parking/api/1.0/permit/application | [JSON](https://raw.githubusercontent.com/idega/parking/BPMN/resources/json-examples/request/parking-permit/nr-1-create-parking-permit-application.json) | [JSON](https://raw.githubusercontent.com/idega/parking/BPMN/resources/json-examples/response/parking-permit/nr-1-create-parking-permit-application.json) |
+| 2 | GET | /permit/status/{id} | Returns status of parking permit application | Header: `Authorization ` | https://reykjavik.parking.idega.is/parking/api/1.0/finance/entries/read | None | [JSON](https://raw.githubusercontent.com/idega/parking/BPMN/resources/json-examples/response/parking-permit/nr-2-get-parking-permit-application-status.json) |
